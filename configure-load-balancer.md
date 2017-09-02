@@ -27,10 +27,6 @@ this file contains the settings about main configuration. Here we have to tell:
         "Name": "RequestFilter",
         "Impl": "NetLoadBalancer.Code.Middleware.RequestFilterMiddleware"
       },
-      //{
-      //  "Name": "Cache",
-      //  "Impl": ""
-      //},
       {
         "Name": "Balancer",
         "Impl": "NetLoadBalancer.Code.Middleware.BalancerMiddleware"
